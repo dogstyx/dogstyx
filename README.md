@@ -39,4 +39,4 @@ Before AI, I spent more than 20 years leading engineering teams and delivery in 
 
 ### Contact
 
-🌐 [intellizy.es](https://www.intellizy.es)
+💼 [LinkedIn](https://www.linkedin.com/in/pedrogomezgonzalez/) · 🌐 [intellizy.es](https://www.intellizy.es)
