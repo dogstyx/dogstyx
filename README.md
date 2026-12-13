@@ -26,7 +26,7 @@ A touch-screen device that helps households with Huawei solar installations, bot
   - works out each home's share of the solar production in shared installations
   - tracks the month's electricity costs
   - alerts the user before consumption exceeds the contracted power
-  - charges plug-in home batteries from surplus solar
+  - charges plug-in home batteries from surplus solar without connecting directly to the inverter, which makes home batteries more cost-effective (under construction)
 - Built on embedded hardware with a 5" touch screen, in C++ with Arduino and LVGL. It reads data from the Huawei FusionSolar API and a home energy meter over WiFi, and updates itself over the Internet.
 
 ### Stack
