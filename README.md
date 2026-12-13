@@ -7,6 +7,7 @@ Technical lead and solutions architect based in Madrid, Spain (CET). I have 30+ 
 ### What I'm building
 
 **Involy: agentic invoicing platform** ([involy.es](https://www.involy.es))
+
 An invoicing platform that takes the friction out of invoicing for freelancers and small and medium businesses, while keeping them compliant with Spain's electronic-invoicing regulations. Users just say what they need, typed in natural language or dictated, for example "send last month's invoice to ACME", "mark April's as paid" or "rectify invoice X". Involy takes care of the rest.
 
 An agentic architecture covers the different parts of the invoicing process: invoice creation, client management, reporting, compliance with the Spanish Tax Agency, and general help for the user.
@@ -16,6 +17,7 @@ An agentic architecture covers the different parts of the invoicing process: inv
 - Integrations: REST API, Stripe, and the Spanish Tax Agency (AEAT) SOAP web services.
 
 **Pulse: smart energy monitor for solar self-consumption**
+
 A touch-screen device that helps households with Huawei solar installations, both individual and shared (community) ones, cut their electricity bill. Solar installers sell it to their customers, optionally under the installer's own brand.
 - **Profiles the home's electricity consumption** across the off-peak, standard and peak tariff periods. The user can then decide, based on their own data, when to consume and which tariff suits their profile.
 - **Compares that profile with electricity tariffs continuously.** It checks the user's consumption against the tariffs of the main electricity companies, and alerts the user when a better tariff appears, with an estimate of the saving.
