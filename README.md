@@ -12,7 +12,7 @@ An invoicing platform that takes the friction out of invoicing for freelancers a
 
 An agentic architecture covers the different parts of the invoicing process: invoice creation, client management, reporting, compliance with the Spanish Tax Agency, and general help for the user.
 - Each agent has tools over the platform's capabilities, plus guardrails that keep behaviour safe and compliant.
-- Evaluation of prompt and model changes before they ship.
+- Prompt and model changes are tested by hand before release, with the help of an audit table that logs the agents' conversations and their cost.
 - Prompt caching for token efficiency, and routing across multiple LLM providers by cost and task fit.
 - Integrations: REST API, Stripe, and the Spanish Tax Agency (AEAT) SOAP web services.
 
@@ -31,7 +31,7 @@ A touch-screen device that helps households with Huawei solar installations, bot
 
 ### Stack
 
-`Ruby on Rails` · `Ruby` · `RubyLLM` · `Anthropic Claude` · `Python` · `C++` · `Arduino` · `LVGL` · `LangChain` · `LangGraph` · `Qdrant` · `REST` · `Stripe` · `RSpec`
+`Ruby on Rails` · `Ruby` · `RubyLLM` · `Anthropic Claude` · `Python` · `C++` · `Arduino` · `LVGL` · `REST` · `Stripe` · `RSpec`
 
 ### Background
 
